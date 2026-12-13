@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hi, I'm Fatima Alirezaie 👋
 
-<!--
-**FatimaAlirezaie20/FatimaAlirezaie20** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Software Engineering student at Yunnan University.
 
-Here are some ideas to get you started:
+## About me
+- Learning web development, Docker, and machine learning
+- Currently working on containerized applications
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projects
+- **Email Spam Classifier**: Flask, scikit-learn, Docker
+- **Task Management System**: Nginx, Flask, MySQL, Docker Compose
+- **Student Management System**: PHP, MySQL, Docker Compose
+
+## Skills
+Python · Flask · PHP · MySQL · Docker · Git · HTML/CSS/JavaScript
+
+## Contact
+📧 alirezaiefatima@gmail.com
